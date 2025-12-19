@@ -3,3 +3,6 @@ It helps users track daily tasks.
 Users can add and delete tasks.
 The app focuses on simplicity.
 It is beginner-friendly.
+The system will support notifications.
+Students can track academic progress.
+Mobile support is planned.
